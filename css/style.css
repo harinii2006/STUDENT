@@ -1,0 +1,2111 @@
+/* ==========================================================================
+   ABC COLLEGE - IT DEPARTMENT
+   COMPLETE RESPONSIVE STYLE SHEET
+   Supports:
+   index.html
+   about.html
+   faculty.html
+   students.html
+   course.html
+   events.html
+   announcement.html
+   gallery.html
+   timetable.html
+   contact.html
+   ========================================================================== */
+
+
+/* ==========================================================================
+   1. GLOBAL RESET & BASE LAYOUT
+   ========================================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+        Roboto, Arial, sans-serif;
+
+    background: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+
+/* ==========================================================================
+   2. COMMON CONTAINER
+   ========================================================================== */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+main {
+    flex: 1;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: 2.25rem;
+    color: #0f172a;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid #38bdf8;
+    display: inline-block;
+    padding-bottom: 0.25rem;
+}
+
+p {
+    color: #475569;
+}
+
+
+/* ==========================================================================
+   3. HEADER
+   ========================================================================== */
+
+header {
+    background: linear-gradient(135deg, #0b132b, #111c3d);
+
+    color: #ffffff;
+
+    padding: 1rem 2rem;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.20);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+
+/* ==========================================================================
+   4. LOGO / COLLEGE BRAND
+   Supports .logo AND .brand-container
+   ========================================================================== */
+
+.logo,
+.brand-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo h2,
+.brand-title {
+    color: #ffffff;
+    font-size: 1.45rem;
+    font-weight: 800;
+    margin: 0;
+}
+
+.logo p,
+.brand-subtitle {
+    color: #cbd5e1;
+    font-size: 0.82rem;
+    margin: 2px 0 0;
+}
+
+
+/* ==========================================================================
+   5. NAVIGATION
+   ========================================================================== */
+
+header > nav,
+header nav {
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+
+/* Navigation links */
+
+header nav a {
+    color: #cbd5e1;
+
+    font-size: 0.90rem;
+    font-weight: 600;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 0.4rem;
+
+    padding: 0.45rem 0.15rem;
+
+    border-bottom: 2px solid transparent;
+
+    transition:
+        color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+header nav a i {
+    font-size: 0.85rem;
+}
+
+
+/* Hover */
+
+header nav a:hover {
+    color: #38bdf8;
+    border-bottom-color: #38bdf8;
+    transform: translateY(-1px);
+}
+
+
+/* Active */
+
+header nav a.active {
+    color: #38bdf8;
+    border-bottom-color: #38bdf8;
+}
+
+
+/* Old navigation ul support */
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.15rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+/* ==========================================================================
+   6. GENERAL PAGE CONTENT
+   ========================================================================== */
+
+main.container {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+section {
+    width: 100%;
+}
+
+
+/* ==========================================================================
+   7. HERO SECTION - HOME
+   ========================================================================== */
+
+.hero {
+    max-width: 1200px;
+    margin: 2rem auto;
+
+    text-align: center;
+
+    padding: 5rem 1.5rem;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #eff6ff
+        );
+
+    border-radius: 18px;
+
+    border: 1px solid #dbeafe;
+
+    box-shadow:
+        0 15px 40px rgba(15, 23, 42, 0.08);
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Decorative background */
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 260px;
+    height: 260px;
+
+    background: rgba(56, 189, 248, 0.12);
+
+    border-radius: 50%;
+
+    top: -100px;
+    right: -80px;
+}
+
+.hero::after {
+    content: "";
+
+    position: absolute;
+
+    width: 200px;
+    height: 200px;
+
+    background: rgba(37, 99, 235, 0.08);
+
+    border-radius: 50%;
+
+    bottom: -100px;
+    left: -70px;
+}
+
+
+.hero > * {
+    position: relative;
+    z-index: 2;
+}
+
+
+.hero h1 {
+    border-bottom: none;
+
+    font-size: clamp(2rem, 5vw, 3.5rem);
+
+    color: #1e40af;
+
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.15rem;
+
+    color: #475569;
+
+    max-width: 700px;
+
+    margin: 0 auto 1.5rem;
+}
+
+
+/* ==========================================================================
+   8. BUTTONS
+   ========================================================================== */
+
+.btn,
+.btn-submit,
+.hero a {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 0.5rem;
+
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #1d4ed8
+    );
+
+    color: #ffffff;
+
+    padding: 0.75rem 1.25rem;
+
+    border-radius: 8px;
+
+    border: none;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease;
+}
+
+.btn:hover,
+.btn-submit:hover,
+.hero a:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 20px rgba(37, 99, 235, 0.25);
+}
+
+
+/* ==========================================================================
+   9. PAGE BANNER
+   ========================================================================== */
+
+.page-banner {
+    background:
+        linear-gradient(
+            135deg,
+            #0b132b,
+            #1e40af
+        );
+
+    color: #ffffff;
+
+    text-align: center;
+
+    padding: 4rem 1.5rem;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.page-banner::before {
+    content: "";
+
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    border-radius: 50%;
+
+    background: rgba(56, 189, 248, 0.12);
+
+    top: -180px;
+    right: 5%;
+}
+
+.page-banner-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 850px;
+
+    margin: auto;
+}
+
+.page-banner h1 {
+    color: #ffffff;
+
+    border-bottom: none;
+
+    font-size: clamp(2rem, 5vw, 2.8rem);
+
+    margin-bottom: 0.75rem;
+}
+
+.page-banner p {
+    color: #dbeafe;
+
+    max-width: 700px;
+
+    margin: auto;
+
+    font-size: 1.05rem;
+}
+
+
+/* ==========================================================================
+   10. ABOUT PAGE
+   ========================================================================== */
+
+.grid-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 1.5rem;
+
+    margin-top: 1.5rem;
+}
+
+
+/* General Cards */
+
+.card,
+.course-card,
+.event-card {
+    background: #ffffff;
+
+    padding: 1.5rem;
+
+    border-radius: 14px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 5px 15px rgba(15, 23, 42, 0.06);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.card:hover,
+.course-card:hover,
+.event-card:hover {
+    transform: translateY(-7px);
+
+    border-color: #bfdbfe;
+
+    box-shadow:
+        0 15px 30px rgba(15, 23, 42, 0.12);
+}
+
+.card h3,
+.course-card h3,
+.event-card h3 {
+    color: #1e40af;
+
+    margin-bottom: 0.6rem;
+}
+
+.card p,
+.course-card p,
+.event-card p {
+    color: #64748b;
+}
+
+
+/* ==========================================================================
+   11. ABOUT - STATS
+   ========================================================================== */
+
+.stats-section {
+    margin: 3rem 0;
+
+    text-align: center;
+}
+
+.stats-section h2 {
+    color: #0f172a;
+
+    margin-bottom: 1.5rem;
+}
+
+.stats-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(200px, 1fr));
+
+    gap: 1.25rem;
+}
+
+.stat-card {
+    background: #ffffff;
+
+    padding: 1.75rem 1rem;
+
+    border-radius: 14px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 5px 15px rgba(15, 23, 42, 0.06);
+
+    transition: 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #93c5fd;
+}
+
+.stat-card h3 {
+    color: #2563eb;
+
+    font-size: 2rem;
+
+    margin-bottom: 0.3rem;
+}
+
+.stat-card p {
+    color: #64748b;
+}
+
+
+/* ==========================================================================
+   12. FACILITIES
+   ========================================================================== */
+
+.facilities-section {
+    background: #ffffff;
+
+    padding: 2rem;
+
+    border-radius: 14px;
+
+    border: 1px solid #e2e8f0;
+
+    margin-top: 2rem;
+
+    box-shadow:
+        0 5px 15px rgba(15, 23, 42, 0.05);
+}
+
+.facilities-section h2 {
+    color: #0f172a;
+
+    margin-bottom: 1rem;
+}
+
+.facilities-section ul {
+    padding-left: 1.3rem;
+}
+
+.facilities-section li {
+    margin-bottom: 0.8rem;
+
+    color: #475569;
+}
+
+
+/* ==========================================================================
+   13. FACULTY PAGE
+   ========================================================================== */
+
+.faculty-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: 1.5rem;
+
+    margin-top: 1.5rem;
+}
+
+.faculty-card {
+    background: #ffffff;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 14px;
+
+    padding: 1.5rem;
+
+    text-align: center;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.05);
+
+    transition: 0.3s ease;
+}
+
+.faculty-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 15px 30px rgba(15, 23, 42, 0.12);
+}
+
+.faculty-card img {
+    width: 115px;
+    height: 115px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    margin-bottom: 1rem;
+
+    border: 4px solid #38bdf8;
+
+    padding: 3px;
+}
+
+.faculty-card h3 {
+    color: #0f172a;
+
+    margin-bottom: 0.25rem;
+}
+
+.faculty-card p {
+    color: #64748b;
+
+    font-size: 0.9rem;
+}
+
+
+/* ==========================================================================
+   14. COURSES PAGE
+   Supports .course-container AND .course-grid
+   ========================================================================== */
+
+.courses-section {
+    padding: 3rem 0;
+}
+
+.section-title {
+    text-align: center;
+
+    margin-bottom: 2.5rem;
+}
+
+.section-title h2 {
+    color: #0f172a;
+
+    font-size: 2rem;
+
+    margin-bottom: 0.5rem;
+}
+
+.section-title p {
+    color: #64748b;
+}
+
+
+/* Course grid */
+
+.course-container,
+.course-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 1.5rem;
+
+    margin-top: 1.5rem;
+}
+
+
+/* Course card */
+
+.course-card {
+    position: relative;
+
+    padding: 1.7rem;
+
+    overflow: hidden;
+}
+
+
+/* Top line */
+
+.course-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #2563eb,
+            #38bdf8
+        );
+}
+
+
+/* Course icon */
+
+.course-icon {
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    font-size: 1.8rem;
+
+    margin-bottom: 1rem;
+}
+
+
+/* Course title */
+
+.course-card h3 {
+    color: #0f172a;
+
+    font-size: 1.25rem;
+
+    margin-bottom: 0.75rem;
+}
+
+
+/* Course description */
+
+.course-card p {
+    font-size: 0.92rem;
+
+    margin-bottom: 1rem;
+}
+
+
+/* Course details */
+
+.course-card ul {
+    list-style: none;
+
+    padding: 0;
+
+    margin-bottom: 1.25rem;
+}
+
+.course-card li {
+    padding: 0.45rem 0;
+
+    border-bottom: 1px solid #f1f5f9;
+
+    color: #64748b;
+
+    font-size: 0.9rem;
+}
+
+.course-card li strong {
+    color: #334155;
+}
+
+
+/* Course button */
+
+.course-card .btn {
+    width: 100%;
+}
+
+
+/* ==========================================================================
+   15. EVENTS PAGE (BASIC EVENT CARDS - .event-card)
+   ========================================================================== */
+
+.events-section {
+    padding: 3rem 0;
+}
+
+.events-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(290px, 1fr));
+
+    gap: 1.5rem;
+
+    margin-top: 1.5rem;
+}
+
+
+/* Event card */
+
+.event-card {
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 0;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+/* Event top */
+
+.event-card-header {
+    background:
+        linear-gradient(
+            135deg,
+            #0b132b,
+            #1e40af
+        );
+
+    color: #ffffff;
+
+    padding: 1.2rem;
+}
+
+.event-card-header h3 {
+    color: #ffffff;
+
+    margin: 0;
+}
+
+
+/* Event content */
+
+.event-card-body {
+    padding: 1.4rem;
+}
+
+
+/* Event date */
+
+.event-date {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 0.4rem;
+
+    background: #dbeafe;
+
+    color: #1e40af;
+
+    font-weight: 700;
+
+    padding: 0.4rem 0.75rem;
+
+    border-radius: 6px;
+
+    font-size: 0.82rem;
+
+    margin-bottom: 0.8rem;
+}
+
+
+/* Event metadata */
+
+.event-meta {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 0.5rem;
+
+    margin-top: 1rem;
+}
+
+.event-meta span {
+    background: #f1f5f9;
+
+    color: #475569;
+
+    padding: 0.35rem 0.6rem;
+
+    border-radius: 5px;
+
+    font-size: 0.78rem;
+}
+
+
+/* Event button */
+
+.event-card .btn {
+    margin-top: 1rem;
+}
+
+
+/* ==========================================================================
+   15B. ADVANCED EVENTS PAGE (events.html - .advanced-event-card)
+   Covers: page-banner badge, search/filter controls, event list cards
+   ========================================================================== */
+
+/* Badge inside page banner */
+
+.event-badge {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 0.5rem;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    color: #dbeafe;
+
+    padding: 0.4rem 0.9rem;
+
+    border-radius: 30px;
+
+    font-size: 0.82rem;
+
+    font-weight: 700;
+
+    margin-bottom: 1rem;
+}
+
+
+/* Controls wrapper (search + filters) */
+
+.event-controls {
+    max-width: 1200px;
+
+    margin: 2rem auto 0;
+
+    padding: 0 1.5rem;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 1.25rem;
+}
+
+
+/* Search box */
+
+.event-search {
+    position: relative;
+
+    width: 100%;
+
+    max-width: 500px;
+}
+
+.event-search i {
+    position: absolute;
+
+    left: 1rem;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #94a3b8;
+}
+
+.event-search input {
+    width: 100%;
+
+    padding: 0.85rem 1rem 0.85rem 2.6rem;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 8px;
+
+    font-size: 1rem;
+
+    outline: none;
+
+    background: #ffffff;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.event-search input:focus {
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+
+/* Filter buttons */
+
+.event-filters {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 0.6rem;
+}
+
+.filter-btn {
+    background: #ffffff;
+
+    color: #475569;
+
+    border: 1px solid #e2e8f0;
+
+    padding: 0.55rem 1.1rem;
+
+    border-radius: 30px;
+
+    font-size: 0.85rem;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.filter-btn:hover {
+    border-color: #93c5fd;
+
+    color: #1e40af;
+
+    transform: translateY(-2px);
+}
+
+.filter-btn.active {
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #1d4ed8
+        );
+
+    color: #ffffff;
+
+    border-color: transparent;
+
+    box-shadow:
+        0 8px 18px rgba(37, 99, 235, 0.25);
+}
+
+
+/* Events list container */
+
+.events-container {
+    max-width: 1200px;
+
+    margin: 2.5rem auto 0;
+
+    padding: 0 1.5rem 3rem;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(320px, 1fr));
+
+    gap: 1.5rem;
+}
+
+
+/* Advanced event card */
+
+.advanced-event-card {
+    background: #ffffff;
+
+    border: 1px solid #e2e8f0;
+
+    border-left: 5px solid #2563eb;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 5px 15px rgba(15, 23, 42, 0.06);
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 1.1rem;
+
+    padding: 1.4rem;
+
+    animation: fadeUp 0.5s ease both;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.advanced-event-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 15px 30px rgba(15, 23, 42, 0.12);
+}
+
+
+/* Category accent colors */
+
+.advanced-event-card.technical {
+    border-left-color: #2563eb;
+}
+
+.advanced-event-card.workshop {
+    border-left-color: #38bdf8;
+}
+
+.advanced-event-card.competition {
+    border-left-color: #f59e0b;
+}
+
+.advanced-event-card.seminar {
+    border-left-color: #10b981;
+}
+
+.advanced-event-card.cultural {
+    border-left-color: #ec4899;
+}
+
+
+/* Date box */
+
+.event-date-box {
+    flex-shrink: 0;
+
+    width: 68px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0b132b,
+            #1e40af
+        );
+
+    color: #ffffff;
+
+    border-radius: 10px;
+
+    padding: 0.7rem 0.4rem;
+}
+
+.event-date-box strong {
+    font-size: 1.4rem;
+
+    line-height: 1;
+}
+
+.event-date-box span {
+    font-size: 0.75rem;
+
+    letter-spacing: 0.06em;
+
+    margin-top: 0.2rem;
+
+    color: #cbd5e1;
+}
+
+
+/* Card content */
+
+.event-content {
+    flex: 1;
+
+    min-width: 0;
+}
+
+.event-category {
+    display: inline-block;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    font-size: 0.75rem;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.04em;
+
+    padding: 0.25rem 0.6rem;
+
+    border-radius: 5px;
+
+    margin-bottom: 0.6rem;
+}
+
+.event-category.technical-label {
+    background: #dbeafe;
+
+    color: #1e40af;
+}
+
+.event-content h2 {
+    font-size: 1.15rem;
+
+    color: #0f172a;
+
+    margin-bottom: 0.5rem;
+
+    border-bottom: none;
+
+    display: block;
+}
+
+.event-content p {
+    font-size: 0.9rem;
+
+    color: #64748b;
+
+    margin-bottom: 0.9rem;
+}
+
+
+/* Event info row (time / location) */
+
+.event-info {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 1rem;
+
+    margin-bottom: 0.9rem;
+}
+
+.event-info span {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 0.4rem;
+
+    font-size: 0.82rem;
+
+    color: #475569;
+}
+
+.event-info i {
+    color: #2563eb;
+}
+
+
+/* Register / Join button */
+
+.event-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 0.45rem;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #1d4ed8
+        );
+
+    color: #ffffff;
+
+    padding: 0.55rem 1.1rem;
+
+    border-radius: 8px;
+
+    font-size: 0.85rem;
+
+    font-weight: 700;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.event-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 20px rgba(37, 99, 235, 0.25);
+}
+
+
+/* ==========================================================================
+   16. GALLERY PAGE
+   ========================================================================== */
+
+.gallery-section {
+    max-width: 1200px;
+
+    width: 100%;
+
+    margin: 0 auto;
+
+    padding: 4rem 1.5rem;
+}
+
+.gallery-section > h2 {
+    text-align: center;
+
+    color: #0f172a;
+
+    font-size: 2rem;
+
+    margin-bottom: 0.5rem;
+}
+
+.gallery-intro {
+    text-align: center;
+
+    color: #64748b;
+
+    max-width: 700px;
+
+    margin: 0 auto 2.5rem;
+}
+
+
+/* Gallery container */
+
+.gallery-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 1.5rem;
+}
+
+
+/* Gallery card */
+
+.gallery-container .gallery-item {
+    position: relative;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 5px 15px rgba(15, 23, 42, 0.10);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.gallery-container .gallery-item:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 18px 35px rgba(15, 23, 42, 0.18);
+}
+
+
+/* Gallery image */
+
+.gallery-container .gallery-item img {
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.5s ease;
+}
+
+.gallery-container .gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+
+/* Gallery overlay */
+
+.gallery-container .gallery-item::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    height: 50%;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(15, 23, 42, 0.95),
+            rgba(15, 23, 42, 0)
+        );
+
+    z-index: 1;
+
+    pointer-events: none;
+}
+
+
+/* Gallery caption */
+
+.gallery-caption {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    padding: 1.25rem;
+
+    color: #ffffff;
+
+    z-index: 2;
+}
+
+.gallery-caption h3 {
+    color: #ffffff;
+
+    font-size: 1.1rem;
+
+    margin-bottom: 0.25rem;
+}
+
+.gallery-caption p {
+    color: #e2e8f0;
+
+    font-size: 0.84rem;
+}
+
+
+/* Eye icon */
+
+.gallery-container .gallery-item::after {
+    content: "\f06e";
+
+    font-family: "Font Awesome 6 Free";
+
+    font-weight: 900;
+
+    position: absolute;
+
+    top: 15px;
+    right: 15px;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(15, 23, 42, 0.75);
+
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    opacity: 0;
+
+    transform: scale(0.7);
+
+    transition: 0.3s ease;
+
+    z-index: 3;
+}
+
+.gallery-container .gallery-item:hover::after {
+    opacity: 1;
+
+    transform: scale(1);
+}
+
+
+/* ==========================================================================
+   17. ANNOUNCEMENTS
+   ========================================================================== */
+
+.announcement-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 1.25rem;
+
+    margin-top: 1.5rem;
+}
+
+.announcement-card {
+    background: #ffffff;
+
+    padding: 1.3rem 1.5rem;
+
+    border-left: 5px solid #2563eb;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 5px 15px rgba(15, 23, 42, 0.06);
+
+    transition: 0.3s ease;
+}
+
+.announcement-card:hover {
+    transform: translateX(5px);
+
+    box-shadow:
+        0 10px 25px rgba(15, 23, 42, 0.10);
+}
+
+.announcement-card.urgent {
+    border-left-color: #ef4444;
+}
+
+.announcement-card h3 {
+    color: #0f172a;
+
+    margin-bottom: 0.25rem;
+}
+
+.announcement-meta {
+    font-size: 0.85rem;
+
+    color: #64748b;
+
+    margin-bottom: 0.5rem;
+
+    font-weight: 600;
+}
+
+
+/* ==========================================================================
+   18. SEARCH
+   ========================================================================== */
+
+.search-container {
+    margin-bottom: 1.5rem;
+
+    display: flex;
+
+    justify-content: center;
+}
+
+.search-container input {
+    width: 100%;
+
+    max-width: 500px;
+
+    padding: 0.85rem 1rem;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 8px;
+
+    font-size: 1rem;
+
+    outline: none;
+
+    background: #ffffff;
+
+    transition: 0.25s ease;
+}
+
+.search-container input:focus {
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+
+/* ==========================================================================
+   19. TABLES - STUDENTS / TIMETABLE
+   ========================================================================== */
+
+.table-wrapper {
+    overflow-x: auto;
+
+    background: #ffffff;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 15px rgba(15, 23, 42, 0.07);
+
+    border: 1px solid #e2e8f0;
+}
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 650px;
+}
+
+th,
+td {
+    padding: 1rem;
+
+    text-align: left;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background:
+        linear-gradient(
+            135deg,
+            #0f172a,
+            #1e293b
+        );
+
+    color: #ffffff;
+
+    font-weight: 700;
+}
+
+td {
+    color: #475569;
+}
+
+tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+tr:hover {
+    background: #eff6ff;
+}
+
+
+/* ==========================================================================
+   20. CONTACT FORM
+   ========================================================================== */
+
+.contact-form {
+    background: #ffffff;
+
+    padding: 2rem;
+
+    border-radius: 14px;
+
+    border: 1px solid #e2e8f0;
+
+    max-width: 650px;
+
+    margin: 1.5rem auto;
+
+    box-shadow:
+        0 8px 25px rgba(15, 23, 42, 0.07);
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+
+    font-weight: 700;
+
+    margin-bottom: 0.5rem;
+
+    color: #334155;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+
+    padding: 0.8rem;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 8px;
+
+    font-size: 1rem;
+
+    outline: none;
+
+    background: #ffffff;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.form-group textarea {
+    min-height: 130px;
+
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+.btn-submit {
+    width: 100%;
+}
+
+
+/* ==========================================================================
+   21. FOOTER
+   ========================================================================== */
+
+footer {
+    background:
+        linear-gradient(
+            135deg,
+            #0b132b,
+            #0f172a
+        );
+
+    color: #94a3b8;
+
+    padding: 2.5rem 1.5rem 1rem;
+
+    margin-top: auto;
+
+    border-top: 1px solid #1e293b;
+}
+
+.footer-content {
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        1.5fr 1fr 1fr;
+
+    gap: 2rem;
+
+    text-align: left;
+}
+
+.footer-content h2,
+.footer-content h3 {
+    color: #ffffff;
+
+    margin-bottom: 0.75rem;
+}
+
+.footer-content p {
+    color: #94a3b8;
+
+    margin-bottom: 0.4rem;
+}
+
+.footer-links {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 0.35rem;
+}
+
+.footer-links a {
+    color: #94a3b8;
+
+    transition: 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #38bdf8;
+
+    padding-left: 4px;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+
+    margin: 2rem auto 0;
+
+    padding-top: 1rem;
+
+    border-top: 1px solid #1e293b;
+
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #64748b;
+
+    margin: 0.2rem;
+}
+
+
+/* ==========================================================================
+   22. MOBILE NAVIGATION
+   ========================================================================== */
+
+@media (max-width: 1000px) {
+
+    header {
+        padding: 1rem;
+    }
+
+    header > nav,
+    header nav {
+        justify-content: center;
+
+        text-align: center;
+    }
+
+    .logo {
+        width: 100%;
+
+        text-align: center;
+
+        margin-bottom: 0.5rem;
+    }
+
+    header nav a {
+        font-size: 0.85rem;
+    }
+}
+
+
+/* ==========================================================================
+   23. TABLET
+   ========================================================================== */
+
+@media (max-width: 900px) {
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero {
+        padding: 4rem 1.5rem;
+    }
+
+    .events-container {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+}
+
+
+/* ==========================================================================
+   24. MOBILE
+   ========================================================================== */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 0 1rem;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .page-banner {
+        padding: 3rem 1rem;
+    }
+
+    .page-banner h1 {
+        font-size: 2rem;
+    }
+
+    .page-banner p {
+        font-size: 0.95rem;
+    }
+
+    .hero {
+        margin: 1rem;
+
+        padding: 3rem 1rem;
+
+        border-radius: 14px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .gallery-section {
+        padding: 3rem 1rem;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+
+        gap: 1.25rem;
+    }
+
+    .gallery-container .gallery-item img {
+        height: 240px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+    }
+
+    .footer-links {
+        align-items: center;
+    }
+
+    header nav {
+        gap: 0.6rem;
+
+        justify-content: center;
+    }
+
+    header nav a {
+        font-size: 0.78rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .event-controls {
+        padding: 0 1rem;
+    }
+
+    .events-container {
+        grid-template-columns: 1fr;
+
+        padding: 0 1rem 2.5rem;
+    }
+
+    .advanced-event-card {
+        flex-direction: column;
+    }
+
+    .event-date-box {
+        flex-direction: row;
+
+        width: fit-content;
+
+        gap: 0.4rem;
+
+        padding: 0.4rem 0.9rem;
+    }
+
+    .event-date-box span {
+        margin-top: 0;
+    }
+}
+
+
+/* ==========================================================================
+   25. SMALL MOBILE
+   ========================================================================== */
+
+@media (max-width: 400px) {
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header nav a {
+        font-size: 0.72rem;
+    }
+
+    .course-container,
+    .course-grid,
+    .events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .event-filters {
+        gap: 0.4rem;
+    }
+
+    .filter-btn {
+        font-size: 0.78rem;
+
+        padding: 0.45rem 0.85rem;
+    }
+}
+
+
+/* ==========================================================================
+   26. ACCESSIBILITY
+   ========================================================================== */
+
+:focus-visible {
+    outline: 3px solid #38bdf8;
+
+    outline-offset: 3px;
+}
+
+
+/* ==========================================================================
+   27. SIMPLE ANIMATION
+   ========================================================================== */
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+.card,
+.course-card,
+.event-card,
+.faculty-card,
+.gallery-item,
+.stat-card {
+    animation: fadeUp 0.5s ease both;
+}

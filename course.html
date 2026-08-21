@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Courses - ABC College</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+<header>
+
+    <div class="logo">
+        <h2>ABC College</h2>
+        <p>Department of Information Technology</p>
+    </div>
+
+    <nav aria-label="Main Navigation">
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i> Home
+        </a>
+
+        <a href="about.html">
+            <i class="fa-solid fa-circle-info"></i> About
+        </a>
+
+        <a href="faculty.html">
+            <i class="fa-solid fa-user-tie"></i> Faculty
+        </a>
+
+        <a href="students.html">
+            <i class="fa-solid fa-user-graduate"></i> Students
+        </a>
+
+        <a href="course.html" class="active">
+            <i class="fa-solid fa-book-open"></i> Courses
+        </a>
+
+        <a href="events.html">
+            <i class="fa-solid fa-calendar-days"></i> Events
+        </a>
+
+        <a href="announcement.html">
+            <i class="fa-solid fa-bullhorn"></i> Announcements
+        </a>
+
+        <a href="gallery.html">
+            <i class="fa-solid fa-images"></i> Gallery
+        </a>
+
+        <a href="timetable.html">
+            <i class="fa-solid fa-clock"></i> Timetable
+        </a>
+
+        <a href="contact.html">
+            <i class="fa-solid fa-envelope"></i> Contact
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================================================
+     PAGE BANNER
+========================================================= -->
+<section class="page-banner">
+
+    <div class="page-banner-content">
+
+        <h1>Our Courses</h1>
+
+        <p>
+            Explore undergraduate, postgraduate, certification
+            and professional programs offered by the
+            Department of Information Technology.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     COURSES SECTION
+========================================================= -->
+<main class="courses-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Courses Offered</h2>
+
+            <p>
+                Choose from a wide range of technology-focused
+                programs designed for modern careers.
+            </p>
+
+        </div>
+
+
+        <!-- =====================================================
+             SEARCH
+        ====================================================== -->
+        <div class="course-search">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="courseSearch"
+                placeholder="Search courses..."
+                onkeyup="searchCourses()"
+            >
+
+        </div>
+
+
+        <!-- =====================================================
+             FILTER BUTTONS
+        ====================================================== -->
+        <div class="course-filters">
+
+            <button onclick="filterCourses('all')" class="filter-btn active">
+                All Courses
+            </button>
+
+            <button onclick="filterCourses('degree')" class="filter-btn">
+                Degree
+            </button>
+
+            <button onclick="filterCourses('advanced')" class="filter-btn">
+                Advanced
+            </button>
+
+            <button onclick="filterCourses('development')" class="filter-btn">
+                Development
+            </button>
+
+            <button onclick="filterCourses('data')" class="filter-btn">
+                Data & AI
+            </button>
+
+            <button onclick="filterCourses('security')" class="filter-btn">
+                Cyber Security
+            </button>
+
+        </div>
+
+
+        <!-- =====================================================
+             COURSE COUNT
+        ====================================================== -->
+        <div class="course-summary">
+
+            <p>
+                <i class="fa-solid fa-book"></i>
+                <span id="courseCount">36</span> Courses Available
+            </p>
+
+        </div>
+
+
+        <!-- =====================================================
+             COURSE CONTAINER
+        ====================================================== -->
+        <div class="course-container" id="courseContainer">
+
+
+            <!-- COURSE 1 -->
+            <article class="course-card" data-category="degree">
+
+                <span class="course-badge">Popular</span>
+
+                <div class="course-icon">💻</div>
+
+                <h3>B.Sc Information Technology</h3>
+
+                <p>
+                    Build strong foundations in programming,
+                    databases, networking and modern IT systems.
+                </p>
+
+                <ul>
+                    <li><strong>Duration:</strong> 3 Years</li>
+                    <li><strong>Mode:</strong> Full Time</li>
+                    <li><strong>Eligibility:</strong> 12th Pass</li>
+                    <li><strong>Seats:</strong> 120</li>
+                </ul>
+
+                <div class="course-rating">
+                    ⭐ 4.8 / 5
+                </div>
+
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">View Details</a>
+                    <button class="syllabus-btn"
+                            onclick="showSyllabus('B.Sc Information Technology')">
+                        Syllabus
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- COURSE 2 -->
+            <article class="course-card" data-category="degree">
+
+                <div class="course-icon">🖥️</div>
+
+                <h3>BCA</h3>
+
+                <p>
+                    Learn software development, programming,
+                    databases and computer applications.
+                </p>
+
+                <ul>
+                    <li><strong>Duration:</strong> 3 Years</li>
+                    <li><strong>Mode:</strong> Full Time</li>
+                    <li><strong>Eligibility:</strong> 12th Pass</li>
+                    <li><strong>Seats:</strong> 100</li>
+                </ul>
+
+                <div class="course-rating">⭐ 4.7 / 5</div>
+
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">View Details</a>
+                    <button class="syllabus-btn"
+                            onclick="showSyllabus('BCA')">
+                        Syllabus
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- COURSE 3 -->
+            <article class="course-card" data-category="degree">
+
+                <div class="course-icon">⚙️</div>
+
+                <h3>B.Sc Computer Science</h3>
+
+                <p>
+                    Study algorithms, programming, operating systems,
+                    databases and core computer science.
+                </p>
+
+                <ul>
+                    <li><strong>Duration:</strong> 3 Years</li>
+                    <li><strong>Mode:</strong> Full Time</li>
+                    <li><strong>Eligibility:</strong> 12th Pass</li>
+                    <li><strong>Seats:</strong> 120</li>
+                </ul>
+
+                <div class="course-rating">⭐ 4.8 / 5</div>
+
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">View Details</a>
+                    <button class="syllabus-btn"
+                            onclick="showSyllabus('B.Sc Computer Science')">
+                        Syllabus
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- COURSE 4 -->
+            <article class="course-card" data-category="advanced">
+
+                <div class="course-icon">🤖</div>
+
+                <h3>Artificial Intelligence</h3>
+
+                <p>Learn intelligent systems, machine learning and AI applications.</p>
+
+                <ul>
+                    <li><strong>Duration:</strong> 6 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 60</li>
+                </ul>
+
+                <div class="course-rating">⭐ 4.9 / 5</div>
+
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn"
+                            onclick="showSyllabus('Artificial Intelligence')">
+                        Syllabus
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- COURSE 5 -->
+            <article class="course-card" data-category="data">
+
+                <div class="course-icon">📊</div>
+
+                <h3>Data Science</h3>
+
+                <p>Master data analysis, visualization and predictive modelling.</p>
+
+                <ul>
+                    <li><strong>Duration:</strong> 6 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 60</li>
+                </ul>
+
+                <div class="course-rating">⭐ 4.9 / 5</div>
+
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn"
+                            onclick="showSyllabus('Data Science')">
+                        Syllabus
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- COURSE 6 -->
+            <article class="course-card" data-category="development">
+
+                <div class="course-icon">🌐</div>
+
+                <h3>Full Stack Web Development</h3>
+
+                <p>Build complete modern web applications from frontend to backend.</p>
+
+                <ul>
+                    <li><strong>Duration:</strong> 6 Months</li>
+                    <li><strong>Mode:</strong> Full Time</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 80</li>
+                </ul>
+
+                <div class="course-rating">⭐ 4.9 / 5</div>
+
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn"
+                            onclick="showSyllabus('Full Stack Web Development')">
+                        Syllabus
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- COURSE 7 -->
+            <article class="course-card" data-category="development">
+
+                <div class="course-icon">⚛️</div>
+
+                <h3>React Development</h3>
+
+                <p>Develop interactive frontend applications using React.</p>
+
+                <ul>
+                    <li><strong>Duration:</strong> 4 Months</li>
+                    <li><strong>Mode:</strong> Online</li>
+                    <li><strong>Level:</strong> Intermediate</li>
+                    <li><strong>Seats:</strong> 50</li>
+                </ul>
+
+                <div class="course-rating">⭐ 4.7 / 5</div>
+
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn"
+                            onclick="showSyllabus('React Development')">
+                        Syllabus
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- COURSE 8 -->
+            <article class="course-card" data-category="development">
+
+                <div class="course-icon">🟢</div>
+
+                <h3>Node.js Development</h3>
+
+                <p>Build scalable backend applications using Node.js and Express.</p>
+
+                <ul>
+                    <li><strong>Duration:</strong> 4 Months</li>
+                    <li><strong>Mode:</strong> Online</li>
+                    <li><strong>Level:</strong> Intermediate</li>
+                    <li><strong>Seats:</strong> 50</li>
+                </ul>
+
+                <div class="course-rating">⭐ 4.7 / 5</div>
+
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn"
+                            onclick="showSyllabus('Node.js Development')">
+                        Syllabus
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- COURSE 9 -->
+            <article class="course-card" data-category="development">
+
+                <div class="course-icon">🍃</div>
+
+                <h3>MERN Stack Development</h3>
+
+                <p>Learn MongoDB, Express, React and Node.js through real projects.</p>
+
+                <ul>
+                    <li><strong>Duration:</strong> 6 Months</li>
+                    <li><strong>Mode:</strong> Full Time</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 70</li>
+                </ul>
+
+                <div class="course-rating">⭐ 5.0 / 5</div>
+
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn"
+                            onclick="showSyllabus('MERN Stack Development')">
+                        Syllabus
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- COURSE 10 -->
+            <article class="course-card" data-category="data">
+
+                <div class="course-icon">🐍</div>
+
+                <h3>Python Programming</h3>
+
+                <p>Learn Python programming from fundamentals to advanced concepts.</p>
+
+                <ul>
+                    <li><strong>Duration:</strong> 3 Months</li>
+                    <li><strong>Mode:</strong> Online</li>
+                    <li><strong>Level:</strong> Beginner</li>
+                    <li><strong>Seats:</strong> 100</li>
+                </ul>
+
+                <div class="course-rating">⭐ 4.8 / 5</div>
+
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn"
+                            onclick="showSyllabus('Python Programming')">
+                        Syllabus
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- COURSE 11 -->
+            <article class="course-card" data-category="data">
+
+                <div class="course-icon">🧠</div>
+
+                <h3>Machine Learning</h3>
+
+                <p>Explore supervised and unsupervised machine learning algorithms.</p>
+
+                <ul>
+                    <li><strong>Duration:</strong> 6 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 50</li>
+                </ul>
+
+                <div class="course-rating">⭐ 4.9 / 5</div>
+
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn"
+                            onclick="showSyllabus('Machine Learning')">
+                        Syllabus
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- COURSE 12 -->
+            <article class="course-card" data-category="security">
+
+                <div class="course-icon">🔐</div>
+
+                <h3>Cyber Security</h3>
+
+                <p>Learn network security, threat detection and security fundamentals.</p>
+
+                <ul>
+                    <li><strong>Duration:</strong> 6 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 60</li>
+                </ul>
+
+                <div class="course-rating">⭐ 4.8 / 5</div>
+
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn"
+                            onclick="showSyllabus('Cyber Security')">
+                        Syllabus
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- COURSE 13 -->
+            <article class="course-card" data-category="advanced">
+                <div class="course-icon">☁️</div>
+                <h3>Cloud Computing</h3>
+                <p>Learn cloud infrastructure, deployment and cloud-based applications.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 4 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 60</li>
+                </ul>
+                <div class="course-rating">⭐ 4.8 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Cloud Computing')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 14 -->
+            <article class="course-card" data-category="security">
+                <div class="course-icon">🛡️</div>
+                <h3>Ethical Hacking</h3>
+                <p>Study defensive security concepts and ethical security testing.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 4 Months</li>
+                    <li><strong>Mode:</strong> Full Time</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 50</li>
+                </ul>
+                <div class="course-rating">⭐ 4.7 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Ethical Hacking')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 15 -->
+            <article class="course-card" data-category="data">
+                <div class="course-icon">📈</div>
+                <h3>Data Analytics</h3>
+                <p>Turn data into useful insights using analytics and visualization.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 4 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Intermediate</li>
+                    <li><strong>Seats:</strong> 70</li>
+                </ul>
+                <div class="course-rating">⭐ 4.8 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Data Analytics')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 16 -->
+            <article class="course-card" data-category="development">
+                <div class="course-icon">📱</div>
+                <h3>Mobile App Development</h3>
+                <p>Learn concepts for designing and developing modern mobile applications.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 5 Months</li>
+                    <li><strong>Mode:</strong> Full Time</li>
+                    <li><strong>Level:</strong> Intermediate</li>
+                    <li><strong>Seats:</strong> 60</li>
+                </ul>
+                <div class="course-rating">⭐ 4.8 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Mobile App Development')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 17 -->
+            <article class="course-card" data-category="development">
+                <div class="course-icon">☕</div>
+                <h3>Java Programming</h3>
+                <p>Build a strong foundation in Java programming and object-oriented concepts.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 3 Months</li>
+                    <li><strong>Mode:</strong> Online</li>
+                    <li><strong>Level:</strong> Beginner</li>
+                    <li><strong>Seats:</strong> 100</li>
+                </ul>
+                <div class="course-rating">⭐ 4.7 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Java Programming')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 18 -->
+            <article class="course-card" data-category="development">
+                <div class="course-icon">🔷</div>
+                <h3>C++ Programming</h3>
+                <p>Learn object-oriented programming and problem-solving with C++.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 3 Months</li>
+                    <li><strong>Mode:</strong> Online</li>
+                    <li><strong>Level:</strong> Beginner</li>
+                    <li><strong>Seats:</strong> 100</li>
+                </ul>
+                <div class="course-rating">⭐ 4.6 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('C++ Programming')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 19 -->
+            <article class="course-card" data-category="advanced">
+                <div class="course-icon">🧩</div>
+                <h3>Software Engineering</h3>
+                <p>Understand software development methodologies and engineering practices.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 4 Months</li>
+                    <li><strong>Mode:</strong> Full Time</li>
+                    <li><strong>Level:</strong> Intermediate</li>
+                    <li><strong>Seats:</strong> 70</li>
+                </ul>
+                <div class="course-rating">⭐ 4.7 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Software Engineering')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 20 -->
+            <article class="course-card" data-category="data">
+                <div class="course-icon">🗄️</div>
+                <h3>Database Management</h3>
+                <p>Learn relational databases, SQL and database design concepts.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 3 Months</li>
+                    <li><strong>Mode:</strong> Online</li>
+                    <li><strong>Level:</strong> Intermediate</li>
+                    <li><strong>Seats:</strong> 90</li>
+                </ul>
+                <div class="course-rating">⭐ 4.7 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Database Management')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 21 -->
+            <article class="course-card" data-category="security">
+                <div class="course-icon">🌐</div>
+                <h3>Network Security</h3>
+                <p>Study secure networking, monitoring and security architecture.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 4 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 50</li>
+                </ul>
+                <div class="course-rating">⭐ 4.8 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Network Security')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 22 -->
+            <article class="course-card" data-category="advanced">
+                <div class="course-icon">⚙️</div>
+                <h3>DevOps</h3>
+                <p>Learn software delivery workflows, automation and deployment concepts.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 5 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 60</li>
+                </ul>
+                <div class="course-rating">⭐ 4.8 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('DevOps')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 23 -->
+            <article class="course-card" data-category="data">
+                <div class="course-icon">🧮</div>
+                <h3>Big Data Analytics</h3>
+                <p>Explore large-scale data processing and analytics concepts.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 5 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 50</li>
+                </ul>
+                <div class="course-rating">⭐ 4.7 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Big Data Analytics')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 24 -->
+            <article class="course-card" data-category="advanced">
+                <div class="course-icon">🧠</div>
+                <h3>Deep Learning</h3>
+                <p>Study neural networks and modern deep learning applications.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 5 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 40</li>
+                </ul>
+                <div class="course-rating">⭐ 4.9 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Deep Learning')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 25 -->
+            <article class="course-card" data-category="development">
+                <div class="course-icon">🎨</div>
+                <h3>UI/UX Design</h3>
+                <p>Learn user interface design, user experience and prototyping.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 4 Months</li>
+                    <li><strong>Mode:</strong> Full Time</li>
+                    <li><strong>Level:</strong> Intermediate</li>
+                    <li><strong>Seats:</strong> 60</li>
+                </ul>
+                <div class="course-rating">⭐ 4.8 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('UI UX Design')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 26 -->
+            <article class="course-card" data-category="advanced">
+                <div class="course-icon">🧪</div>
+                <h3>Software Testing</h3>
+                <p>Learn software quality assurance, testing methodologies and automation concepts.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 4 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Intermediate</li>
+                    <li><strong>Seats:</strong> 70</li>
+                </ul>
+                <div class="course-rating">⭐ 4.6 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Software Testing')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 27 -->
+            <article class="course-card" data-category="advanced">
+                <div class="course-icon">⛓️</div>
+                <h3>Blockchain Technology</h3>
+                <p>Understand blockchain architecture, distributed systems and applications.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 4 Months</li>
+                    <li><strong>Mode:</strong> Online</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 50</li>
+                </ul>
+                <div class="course-rating">⭐ 4.6 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Blockchain Technology')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 28 -->
+            <article class="course-card" data-category="advanced">
+                <div class="course-icon">📦</div>
+                <h3>Container Technology</h3>
+                <p>Learn containerization concepts and modern application deployment.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 3 Months</li>
+                    <li><strong>Mode:</strong> Online</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 50</li>
+                </ul>
+                <div class="course-rating">⭐ 4.7 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Container Technology')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 29 -->
+            <article class="course-card" data-category="data">
+                <div class="course-icon">📊</div>
+                <h3>Business Intelligence</h3>
+                <p>Learn dashboards, reporting and data-driven decision making.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 4 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Intermediate</li>
+                    <li><strong>Seats:</strong> 60</li>
+                </ul>
+                <div class="course-rating">⭐ 4.7 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Business Intelligence')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 30 -->
+            <article class="course-card" data-category="advanced">
+                <div class="course-icon">🌍</div>
+                <h3>Internet of Things</h3>
+                <p>Explore connected devices, sensors and IoT application development.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 5 Months</li>
+                    <li><strong>Mode:</strong> Full Time</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 50</li>
+                </ul>
+                <div class="course-rating">⭐ 4.7 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Internet of Things')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 31 -->
+            <article class="course-card" data-category="development">
+                <div class="course-icon">🖥️</div>
+                <h3>JavaScript Development</h3>
+                <p>Master modern JavaScript for interactive web applications.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 3 Months</li>
+                    <li><strong>Mode:</strong> Online</li>
+                    <li><strong>Level:</strong> Intermediate</li>
+                    <li><strong>Seats:</strong> 80</li>
+                </ul>
+                <div class="course-rating">⭐ 4.8 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('JavaScript Development')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 32 -->
+            <article class="course-card" data-category="development">
+                <div class="course-icon">🎮</div>
+                <h3>Game Development</h3>
+                <p>Learn game design principles, programming and interactive development.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 6 Months</li>
+                    <li><strong>Mode:</strong> Full Time</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 40</li>
+                </ul>
+                <div class="course-rating">⭐ 4.6 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Game Development')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 33 -->
+            <article class="course-card" data-category="advanced">
+                <div class="course-icon">🐧</div>
+                <h3>Linux Administration</h3>
+                <p>Learn Linux system administration and server management fundamentals.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 4 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Intermediate</li>
+                    <li><strong>Seats:</strong> 60</li>
+                </ul>
+                <div class="course-rating">⭐ 4.7 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Linux Administration')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 34 -->
+            <article class="course-card" data-category="security">
+                <div class="course-icon">🔒</div>
+                <h3>Information Security</h3>
+                <p>Understand information protection, security policies and risk management.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 4 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 60</li>
+                </ul>
+                <div class="course-rating">⭐ 4.8 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Information Security')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 35 -->
+            <article class="course-card" data-category="data">
+                <div class="course-icon">💬</div>
+                <h3>Natural Language Processing</h3>
+                <p>Explore computational methods for working with human language and text data.</p>
+                <ul>
+                    <li><strong>Duration:</strong> 5 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 40</li>
+                </ul>
+                <div class="course-rating">⭐ 4.8 / 5</div>
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn" onclick="showSyllabus('Natural Language Processing')">Syllabus</button>
+                </div>
+            </article>
+
+
+            <!-- COURSE 36 -->
+            <article class="course-card" data-category="advanced">
+                <span class="course-badge">New</span>
+
+                <div class="course-icon">🚀</div>
+
+                <h3>Generative AI</h3>
+
+                <p>
+                    Explore modern generative AI concepts,
+                    applications and responsible AI practices.
+                </p>
+
+                <ul>
+                    <li><strong>Duration:</strong> 4 Months</li>
+                    <li><strong>Mode:</strong> Hybrid</li>
+                    <li><strong>Level:</strong> Advanced</li>
+                    <li><strong>Seats:</strong> 40</li>
+                </ul>
+
+                <div class="course-rating">⭐ 5.0 / 5</div>
+
+                <div class="course-buttons">
+                    <a href="contact.html" class="btn">Enroll</a>
+                    <button class="syllabus-btn"
+                            onclick="showSyllabus('Generative AI')">
+                        Syllabus
+                    </button>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<!-- =========================================================
+     SYLLABUS POPUP
+========================================================= -->
+<div id="syllabusModal" class="syllabus-modal">
+
+    <div class="syllabus-content">
+
+        <button class="close-modal"
+                onclick="closeSyllabus()">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2 id="syllabusTitle">Course Syllabus</h2>
+
+        <div class="syllabus-list">
+
+            <div>
+                <i class="fa-solid fa-code"></i>
+                Programming Fundamentals
+            </div>
+
+            <div>
+                <i class="fa-solid fa-database"></i>
+                Database Management
+            </div>
+
+            <div>
+                <i class="fa-solid fa-laptop-code"></i>
+                Practical Projects
+            </div>
+
+            <div>
+                <i class="fa-solid fa-users"></i>
+                Industry Skills
+            </div>
+
+            <div>
+                <i class="fa-solid fa-certificate"></i>
+                Certification Preparation
+            </div>
+
+        </div>
+
+        <a href="contact.html" class="btn modal-btn">
+            Enquire Now
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+<footer>
+
+    <div class="footer-bottom">
+
+        <p>
+            &copy; 2026 ABC College IT Department.
+            All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+<script>
+
+function searchCourses() {
+
+    const searchInput =
+        document.getElementById("courseSearch").value.toLowerCase();
+
+    const courses =
+        document.querySelectorAll(".course-card");
+
+    let visibleCount = 0;
+
+    courses.forEach(function(course) {
+
+        const courseName =
+            course.querySelector("h3").innerText.toLowerCase();
+
+        if (courseName.includes(searchInput)) {
+
+            course.style.display = "block";
+            visibleCount++;
+
+        } else {
+
+            course.style.display = "none";
+
+        }
+
+    });
+
+    document.getElementById("courseCount").innerText = visibleCount;
+
+}
+
+
+function filterCourses(category) {
+
+    const courses =
+        document.querySelectorAll(".course-card");
+
+    const buttons =
+        document.querySelectorAll(".filter-btn");
+
+    buttons.forEach(function(button) {
+        button.classList.remove("active");
+    });
+
+    event.target.classList.add("active");
+
+    let visibleCount = 0;
+
+    courses.forEach(function(course) {
+
+        if (
+            category === "all" ||
+            course.dataset.category === category
+        ) {
+
+            course.style.display = "block";
+            visibleCount++;
+
+        } else {
+
+            course.style.display = "none";
+
+        }
+
+    });
+
+    document.getElementById("courseCount").innerText = visibleCount;
+
+}
+
+
+function showSyllabus(courseName) {
+
+    document.getElementById("syllabusTitle").innerText =
+        courseName + " - Syllabus";
+
+    document.getElementById("syllabusModal").style.display =
+        "flex";
+
+}
+
+
+function closeSyllabus() {
+
+    document.getElementById("syllabusModal").style.display =
+        "none";
+
+}
+
+
+/* Close popup when clicking outside */
+window.onclick = function(event) {
+
+    const modal =
+        document.getElementById("syllabusModal");
+
+    if (event.target === modal) {
+        modal.style.display = "none";
+    }
+
+};
+
+</script>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

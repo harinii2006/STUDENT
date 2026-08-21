@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcements | IT Department - ABC College</title>
+
+    <!-- Font Awesome CDN for Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Filter Button Active State */
+        .filter-btn {
+            padding: 8px 16px;
+            font-size: 14px;
+            background: #e9f0f7;
+            color: #102a43;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: #0056b3;
+            color: #ffffff;
+        }
+
+        .announcement-card {
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+
+        .no-results {
+            display: none;
+            text-align: center;
+            padding: 40px;
+            color: #627d98;
+            font-size: 16px;
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: var(--shadow-sm);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <div class="logo">
+            <h2>ABC College</h2>
+            <p>Department of Information Technology</p>
+        </div>
+
+        <!-- Navigation with Icons -->
+        <nav aria-label="Main Navigation">
+            <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="about.html"><i class="fa-solid fa-circle-info"></i> About</a>
+            <a href="faculty.html"><i class="fa-solid fa-user-tie"></i> Faculty</a>
+            <a href="students.html"><i class="fa-solid fa-user-graduate"></i> Students</a>
+            <a href="course.html"><i class="fa-solid fa-book-open"></i> Courses</a>
+            <a href="events.html"><i class="fa-solid fa-calendar-days"></i> Events</a>
+            <a href="announcement.html" class="active">
+                <i class="fa-solid fa-bullhorn"></i> Announcements
+            </a>
+            <a href="gallery.html"><i class="fa-solid fa-images"></i> Gallery</a>
+            <a href="timetable.html"><i class="fa-solid fa-clock"></i> Timetable</a>
+            <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+        </nav>
+    </header>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main>
+
+        <!-- PAGE BANNER -->
+        <section class="page-banner">
+            <div class="page-banner-content">
+                <h1>Department Announcements</h1>
+                <p>
+                    Stay updated with the latest news, notices, deadlines,
+                    and academic circulars.
+                </p>
+            </div>
+        </section>
+
+        <!-- ANNOUNCEMENT SECTION -->
+        <section class="announcement-section">
+            <div class="container">
+
+                <!-- CRITICAL URGENT ALERT BANNER -->
+                <div class="announcement-card priority-urgent"
+                    data-category="exams"
+                    style="border-left-color: #d9381e; background-color: #fff5f5; margin-bottom: 30px;">
+
+                    <div class="announcement-date"
+                        style="background-color: #d9381e; color: white;">
+                        URGENT
+                    </div>
+
+                    <div class="announcement-body">
+                        <h3 style="color: #d9381e;">
+                            Mid-Semester Examination Schedule Revised
+                        </h3>
+
+                        <p>
+                            Due to upcoming academic events, the Mid-Semester exams
+                            originally scheduled for August 20th have been postponed.
+                            Check the updated timetable page or contact your class coordinator.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- SEARCH & FILTER TOOLBAR -->
+                <div style="display: flex; gap: 15px; flex-wrap: wrap;
+                    justify-content: space-between; align-items: center;
+                    margin-bottom: 35px; background: white; padding: 20px;
+                    border-radius: 12px; box-shadow: var(--shadow-md);">
+
+                    <!-- Category Filter Buttons -->
+                    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                        <button class="filter-btn active" data-filter="all">
+                            All
+                        </button>
+
+                        <button class="filter-btn" data-filter="academics">
+                            Academics
+                        </button>
+
+                        <button class="filter-btn" data-filter="exams">
+                            Exams
+                        </button>
+
+                        <button class="filter-btn" data-filter="placements">
+                            Placements
+                        </button>
+
+                        <button class="filter-btn" data-filter="events">
+                            Events
+                        </button>
+                    </div>
+
+                    <!-- Search Input -->
+                    <div style="flex-grow: 1; max-width: 300px;">
+                        <input type="text"
+                            id="searchInput"
+                            placeholder="Search announcements..."
+                            style="width: 100%; padding: 8px 14px;
+                            border: 1px solid var(--clr-input-border);
+                            border-radius: 7px; outline: none;">
+                    </div>
+                </div>
+
+                <!-- ANNOUNCEMENTS LIST CONTAINER -->
+                <div class="announcement-container" id="announcementContainer">
+
+                    <!-- Announcement 1 (Placements) -->
+                    <article class="announcement-card" data-category="placements">
+
+                        <div class="announcement-date">
+                            <strong>AUG 15</strong>
+                            <span>2026</span>
+                        </div>
+
+                        <div class="announcement-body" style="width: 100%;">
+
+                            <div style="display: flex; gap: 10px;
+                                align-items: center; margin-bottom: 8px;">
+
+                                <span style="font-size: 12px; font-weight: 700;
+                                    background: #e0f2fe; color: #0369a1;
+                                    padding: 3px 8px; border-radius: 4px;">
+                                    PLACEMENTS
+                                </span>
+
+                                <span style="font-size: 12px; font-weight: 700;
+                                    background: #fef3c7; color: #b45309;
+                                    padding: 3px 8px; border-radius: 4px;">
+                                    HIGH PRIORITY
+                                </span>
+                            </div>
+
+                            <h3>Campus Placement Drive: TechCorp Solutions</h3>
+
+                            <p>
+                                TechCorp Solutions will be visiting our campus on
+                                August 25th for final year B.Tech IT students.
+                                Eligible candidates must submit their updated
+                                resumes to the placement portal before August 20th.
+                            </p>
+
+                            <a href="#" class="btn"
+                                style="margin-top: 12px; font-size: 13px; padding: 6px 14px;">
+                                Download Job Description (PDF)
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Announcement 2 (Academics) -->
+                    <article class="announcement-card" data-category="academics">
+
+                        <div class="announcement-date">
+                            <strong>AUG 12</strong>
+                            <span>2026</span>
+                        </div>
+
+                        <div class="announcement-body" style="width: 100%;">
+
+                            <div style="display: flex; gap: 10px;
+                                align-items: center; margin-bottom: 8px;">
+
+                                <span style="font-size: 12px; font-weight: 700;
+                                    background: #f0fdf4; color: #15803d;
+                                    padding: 3px 8px; border-radius: 4px;">
+                                    ACADEMICS
+                                </span>
+                            </div>
+
+                            <h3>Final Year Project Proposal Submission</h3>
+
+                            <p>
+                                All final-year students are requested to submit
+                                their major project abstracts along with guide
+                                approvals to the departmental coordinator.
+                                Late submissions will attract penalty marks.
+                            </p>
+
+                            <a href="#" class="btn"
+                                style="margin-top: 12px; font-size: 13px; padding: 6px 14px;">
+                                Download Template
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Announcement 3 (Events) -->
+                    <article class="announcement-card" data-category="events">
+
+                        <div class="announcement-date">
+                            <strong>AUG 08</strong>
+                            <span>2026</span>
+                        </div>
+
+                        <div class="announcement-body" style="width: 100%;">
+
+                            <div style="display: flex; gap: 10px;
+                                align-items: center; margin-bottom: 8px;">
+
+                                <span style="font-size: 12px; font-weight: 700;
+                                    background: #fce7f3; color: #be185d;
+                                    padding: 3px 8px; border-radius: 4px;">
+                                    EVENTS
+                                </span>
+                            </div>
+
+                            <h3>Guest Lecture on Cloud Computing Architecture</h3>
+
+                            <p>
+                                An expert guest lecture on Cloud Native Systems &
+                                AWS Architecture by Mr. Rahul Verma (Lead Architect,
+                                CloudSys) is organized for 3rd and 4th-year IT
+                                students this Friday at Seminar Hall B.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Announcement 4 (Exams) -->
+                    <article class="announcement-card" data-category="exams">
+
+                        <div class="announcement-date">
+                            <strong>AUG 01</strong>
+                            <span>2026</span>
+                        </div>
+
+                        <div class="announcement-body" style="width: 100%;">
+
+                            <div style="display: flex; gap: 10px;
+                                align-items: center; margin-bottom: 8px;">
+
+                                <span style="font-size: 12px; font-weight: 700;
+                                    background: #fef2f2; color: #b91c1c;
+                                    padding: 3px 8px; border-radius: 4px;">
+                                    EXAMS
+                                </span>
+                            </div>
+
+                            <h3>Supplementary Exam Registration Open</h3>
+
+                            <p>
+                                Registrations for the odd semester supplementary
+                                examinations are now open. Students with backlogs
+                                can pay the examination fee through the official
+                                college portal before August 15th.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- NO RESULTS FOUND MESSAGE -->
+                    <div class="no-results" id="noResultsMsg">
+                        No announcements found matching your criteria.
+                    </div>
+
+                </div>
+
+                <!-- PAGINATION -->
+                <div style="display: flex; justify-content: center;
+                    gap: 8px; margin-top: 40px;">
+
+                    <a href="#" class="btn"
+                        style="padding: 8px 14px; background: #e9f0f7; color: #102a43;">
+                        &laquo; Prev
+                    </a>
+
+                    <a href="#" class="btn" style="padding: 8px 14px;">1</a>
+
+                    <a href="#" class="btn"
+                        style="padding: 8px 14px; background: #e9f0f7; color: #102a43;">
+                        2
+                    </a>
+
+                    <a href="#" class="btn"
+                        style="padding: 8px 14px; background: #e9f0f7; color: #102a43;">
+                        3
+                    </a>
+
+                    <a href="#" class="btn"
+                        style="padding: 8px 14px; background: #e9f0f7; color: #102a43;">
+                        Next &raquo;
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-about">
+                <h2>ABC College</h2>
+                <p>Department of Information Technology</p>
+                <p>
+                    Empowering students through education, technology and innovation.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="faculty.html">Faculty</a>
+                <a href="students.html">Students</a>
+                <a href="course.html">Courses</a>
+                <a href="events.html">Events</a>
+                <a href="announcement.html">Announcements</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="timetable.html">Timetable</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Information</h3>
+                <p>📍 Coimbatore, Tamil Nadu</p>
+                <p>📞 +91 98765 43210</p>
+                <p>✉ info@abccollege.edu</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 ABC College - Department of Information Technology</p>
+            <p>All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+    <!-- ================= FILTER & SEARCH JAVASCRIPT ================= -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const filterButtons = document.querySelectorAll(".filter-btn");
+            const cards = document.querySelectorAll(".announcement-card");
+            const searchInput = document.getElementById("searchInput");
+            const noResultsMsg = document.getElementById("noResultsMsg");
+
+            let currentCategory = "all";
+            let searchQuery = "";
+
+            function updateAnnouncements() {
+
+                let visibleCount = 0;
+
+                cards.forEach(card => {
+
+                    const cardCategory =
+                        card.getAttribute("data-category");
+
+                    const cardText =
+                        card.textContent.toLowerCase();
+
+                    const matchesCategory =
+                        (currentCategory === "all" ||
+                            cardCategory === currentCategory);
+
+                    const matchesSearch =
+                        cardText.includes(searchQuery);
+
+                    if (matchesCategory && matchesSearch) {
+                        card.style.display = "flex";
+                        visibleCount++;
+                    } else {
+                        card.style.display = "none";
+                    }
+                });
+
+                noResultsMsg.style.display =
+                    visibleCount === 0 ? "block" : "none";
+            }
+
+            // Category Button Click Handler
+            filterButtons.forEach(button => {
+
+                button.addEventListener("click", function () {
+
+                    filterButtons.forEach(btn =>
+                        btn.classList.remove("active")
+                    );
+
+                    this.classList.add("active");
+
+                    currentCategory =
+                        this.getAttribute("data-filter");
+
+                    updateAnnouncements();
+                });
+            });
+
+            // Real-Time Search Handler
+            searchInput.addEventListener("input", function (e) {
+
+                searchQuery =
+                    e.target.value.toLowerCase().trim();
+
+                updateAnnouncements();
+            });
+
+        });
+    </script>
+
+    <!-- Main JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

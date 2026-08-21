@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Events | ABC College</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+        /* ===============================
+           RESET
+        =============================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f8fc;
+            color: #102a43;
+            line-height: 1.6;
+        }
+
+
+        /* ===============================
+           HEADER
+        =============================== */
+
+        .events-header {
+            background: #ffffff;
+            padding: 18px 5%;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            flex-wrap: wrap;
+            gap: 20px;
+
+            box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+
+            position: relative;
+            z-index: 10;
+        }
+
+        .events-logo h2 {
+            color: #102a43;
+            font-size: 25px;
+        }
+
+        .events-logo p {
+            color: #607d9b;
+            font-size: 13px;
+        }
+
+        .events-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        .events-nav a {
+            text-decoration: none;
+            color: #304b63;
+
+            padding: 9px 11px;
+
+            border-radius: 7px;
+
+            font-size: 13px;
+            font-weight: 600;
+
+            transition: 0.3s;
+        }
+
+        .events-nav a i {
+            margin-right: 4px;
+        }
+
+        .events-nav a:hover,
+        .events-nav a.active {
+            background: #2563eb;
+            color: white;
+        }
+
+
+        /* ===============================
+           HERO
+        =============================== */
+
+        .events-hero {
+
+            min-height: 350px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+
+            background:
+                linear-gradient(
+                    rgba(8,30,65,0.70),
+                    rgba(8,30,65,0.70)
+                ),
+                url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1800&q=90")
+                center center / cover no-repeat;
+        }
+
+        .events-hero-content {
+            color: white;
+            padding: 30px;
+        }
+
+        .events-hero-content span {
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 4px;
+        }
+
+        .events-hero-content h1 {
+            font-size: 52px;
+            margin: 15px 0;
+        }
+
+        .events-hero-content p {
+            font-size: 18px;
+        }
+
+
+        /* ===============================
+           SECTION
+        =============================== */
+
+        .events-section {
+            padding: 80px 5%;
+            background: #f5f8fc;
+        }
+
+        .events-title {
+            text-align: center;
+            max-width: 850px;
+            margin: 0 auto 50px;
+        }
+
+        .events-title span {
+            color: #2563eb;
+            font-size: 14px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .events-title h2 {
+            color: #102a43;
+            font-size: 38px;
+            margin: 10px 0 15px;
+        }
+
+        .events-title p {
+            color: #607d9b;
+            font-size: 17px;
+        }
+
+
+        /* ===============================
+           EVENT GRID
+        =============================== */
+
+        .events-container {
+
+            max-width: 1400px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, minmax(0, 1fr));
+
+            gap: 30px;
+        }
+
+
+        /* ===============================
+           EVENT CARD
+        =============================== */
+
+        .event-card {
+
+            background: white;
+
+            border-radius: 18px;
+
+            overflow: hidden;
+
+            box-shadow:
+                0 8px 30px rgba(0,0,0,0.09);
+
+            transition: 0.3s;
+        }
+
+        .event-card:hover {
+
+            transform: translateY(-7px);
+
+            box-shadow:
+                0 18px 40px rgba(0,0,0,0.15);
+        }
+
+
+        /* ===============================
+           EVENT IMAGE
+        =============================== */
+
+        .event-photo {
+
+            width: 100%;
+            height: 250px;
+
+            overflow: hidden;
+
+            position: relative;
+
+            background: #dce5ef;
+        }
+
+        .event-photo img {
+
+            width: 100%;
+            height: 100%;
+
+            display: block;
+
+            object-fit: cover;
+            object-position: center;
+
+            transition: 0.5s;
+        }
+
+        .event-card:hover .event-photo img {
+            transform: scale(1.06);
+        }
+
+
+        /* ===============================
+           DATE
+        =============================== */
+
+        .event-date {
+
+            position: absolute;
+
+            top: 15px;
+            left: 15px;
+
+            width: 68px;
+            height: 70px;
+
+            background: white;
+
+            border-radius: 12px;
+
+            display: flex;
+            flex-direction: column;
+
+            justify-content: center;
+            align-items: center;
+
+            box-shadow:
+                0 5px 18px rgba(0,0,0,0.2);
+        }
+
+        .event-date strong {
+            color: #2563eb;
+            font-size: 24px;
+        }
+
+        .event-date small {
+            color: #555;
+            font-weight: bold;
+            font-size: 12px;
+        }
+
+
+        /* ===============================
+           EVENT CONTENT
+        =============================== */
+
+        .event-body {
+            padding: 25px;
+        }
+
+        .event-category {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+            padding: 7px 12px;
+
+            background: #eff6ff;
+
+            color: #2563eb;
+
+            border-radius: 7px;
+
+            font-size: 12px;
+
+            font-weight: bold;
+
+            letter-spacing: 1px;
+        }
+
+        .event-body h3 {
+
+            color: #102a43;
+
+            font-size: 21px;
+
+            margin: 17px 0 10px;
+        }
+
+        .event-body p {
+
+            color: #607d9b;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+
+            min-height: 75px;
+        }
+
+
+        /* ===============================
+           DETAILS
+        =============================== */
+
+        .event-details {
+
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 9px;
+
+            margin: 20px 0;
+        }
+
+        .event-details span {
+
+            color: #49667e;
+
+            font-size: 13px;
+        }
+
+        .event-details i {
+
+            color: #2563eb;
+
+            width: 20px;
+        }
+
+
+        /* ===============================
+           BUTTON
+        =============================== */
+
+        .event-button {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 9px;
+
+            padding: 12px 20px;
+
+            background: #2563eb;
+
+            color: white;
+
+            text-decoration: none;
+
+            border-radius: 9px;
+
+            font-size: 14px;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .event-button:hover {
+
+            background: #102a43;
+
+            transform: translateX(3px);
+        }
+
+
+        /* ===============================
+           GALLERY
+        =============================== */
+
+        .event-gallery {
+
+            padding: 80px 5%;
+
+            background: white;
+        }
+
+        .photo-grid {
+
+            max-width: 1400px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, minmax(0,1fr));
+
+            gap: 25px;
+        }
+
+        .photo-grid img {
+
+            width: 100%;
+
+            height: 270px;
+
+            display: block;
+
+            object-fit: cover;
+
+            border-radius: 15px;
+
+            box-shadow:
+                0 8px 25px rgba(0,0,0,0.12);
+
+            transition: 0.4s;
+        }
+
+        .photo-grid img:hover {
+
+            transform: scale(1.03);
+        }
+
+
+        /* ===============================
+           FOOTER
+        =============================== */
+
+        .events-footer {
+
+            background: #102a43;
+
+            color: white;
+
+            padding: 50px 7%;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            gap: 40px;
+
+            flex-wrap: wrap;
+        }
+
+        .events-footer h2,
+        .events-footer h3 {
+            margin-bottom: 10px;
+        }
+
+        .events-footer p {
+            color: #d7e2ed;
+            margin-bottom: 5px;
+        }
+
+        .copyright {
+
+            text-align: center;
+
+            background: #071c31;
+
+            color: #c9d7e4;
+
+            padding: 17px;
+
+            font-size: 13px;
+        }
+
+
+        /* ===============================
+           TABLET
+        =============================== */
+
+        @media (max-width: 1050px) {
+
+            .events-header {
+                flex-direction: column;
+            }
+
+            .events-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .photo-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+
+        /* ===============================
+           MOBILE
+        =============================== */
+
+        @media (max-width: 650px) {
+
+            .events-header {
+                padding: 15px;
+            }
+
+            .events-logo {
+                text-align: center;
+                width: 100%;
+            }
+
+            .events-nav {
+                width: 100%;
+            }
+
+            .events-nav a {
+                font-size: 12px;
+            }
+
+            .events-hero {
+                min-height: 280px;
+            }
+
+            .events-hero-content h1 {
+                font-size: 34px;
+            }
+
+            .events-hero-content p {
+                font-size: 14px;
+            }
+
+            .events-section {
+                padding: 60px 5%;
+            }
+
+            .events-title h2 {
+                font-size: 28px;
+            }
+
+            .events-container {
+                grid-template-columns: 1fr;
+            }
+
+            .event-photo {
+                height: 240px;
+            }
+
+            .photo-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .photo-grid img {
+                height: 250px;
+            }
+
+            .events-footer {
+                flex-direction: column;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="events-header">
+
+    <div class="events-logo">
+
+        <h2>ABC College</h2>
+
+        <p>
+            Department of Information Technology
+        </p>
+
+    </div>
+
+
+    <nav class="events-nav">
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            Home
+        </a>
+
+        <a href="about.html">
+            <i class="fa-solid fa-circle-info"></i>
+            About
+        </a>
+
+        <a href="faculty.html">
+            <i class="fa-solid fa-user-tie"></i>
+            Faculty
+        </a>
+
+        <a href="students.html">
+            <i class="fa-solid fa-user-graduate"></i>
+            Students
+        </a>
+
+        <a href="course.html">
+            <i class="fa-solid fa-book"></i>
+            Courses
+        </a>
+
+        <a href="events.html" class="active">
+            <i class="fa-solid fa-calendar-days"></i>
+            Events
+        </a>
+
+        <a href="announcement.html">
+            <i class="fa-solid fa-bullhorn"></i>
+            Announcements
+        </a>
+
+        <a href="gallery.html">
+            <i class="fa-solid fa-images"></i>
+            Gallery
+        </a>
+
+        <a href="timetable.html">
+            <i class="fa-solid fa-clock"></i>
+            Timetable
+        </a>
+
+        <a href="contact.html">
+            <i class="fa-solid fa-envelope"></i>
+            Contact
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="events-hero">
+
+    <div class="events-hero-content">
+
+        <span>ABC COLLEGE</span>
+
+        <h1>Department Events</h1>
+
+        <p>
+            Workshops • Symposiums • Hackathons • Seminars • Cultural Events
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     EVENTS
+===================================================== -->
+
+<section class="events-section">
+
+    <div class="events-title">
+
+        <span>WHAT'S HAPPENING</span>
+
+        <h2>
+            Upcoming Department Events
+        </h2>
+
+        <p>
+            Stay updated with academic, technical and extracurricular
+            activities organized by our department.
+        </p>
+
+    </div>
+
+
+    <div class="events-container">
+
+
+        <!-- 1 -->
+
+        <article class="event-card">
+
+            <div class="event-photo">
+
+                <img
+                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85"
+                    alt="Web Development Workshop">
+
+                <div class="event-date">
+                    <strong>25</strong>
+                    <small>AUG</small>
+                </div>
+
+            </div>
+
+
+            <div class="event-body">
+
+                <div class="event-category">
+                    <i class="fa-solid fa-code"></i>
+                    WORKSHOP
+                </div>
+
+                <h3>
+                    Web Development Workshop
+                </h3>
+
+                <p>
+                    Learn modern HTML, CSS, JavaScript and MERN Stack
+                    technologies through practical hands-on sessions.
+                </p>
+
+                <div class="event-details">
+
+                    <span>
+                        <i class="fa-solid fa-calendar"></i>
+                        25 August 2026
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        10:00 AM
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        IT Laboratory
+                    </span>
+
+                </div>
+
+                <a href="contact.html" class="event-button">
+                    Register Now
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- 2 -->
+
+        <article class="event-card">
+
+            <div class="event-photo">
+
+                <img
+                    src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=85"
+                    alt="Technical Symposium">
+
+                <div class="event-date">
+                    <strong>30</strong>
+                    <small>AUG</small>
+                </div>
+
+            </div>
+
+
+            <div class="event-body">
+
+                <div class="event-category">
+                    <i class="fa-solid fa-microchip"></i>
+                    SYMPOSIUM
+                </div>
+
+                <h3>
+                    Tech Vision 2026 Symposium
+                </h3>
+
+                <p>
+                    Participate in paper presentations, coding contests,
+                    technical quizzes, UI design and project exhibitions.
+                </p>
+
+                <div class="event-details">
+
+                    <span>
+                        <i class="fa-solid fa-calendar"></i>
+                        30 August 2026
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        09:30 AM
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Seminar Hall
+                    </span>
+
+                </div>
+
+                <a href="contact.html" class="event-button">
+                    View Schedule
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- 3 -->
+
+        <article class="event-card">
+
+            <div class="event-photo">
+
+                <img
+                    src="https://images.unsplash.com/photo-1544928147-79a2dbc1f389?auto=format&fit=crop&w=900&q=85"
+                    alt="Teachers Day Celebration">
+
+                <div class="event-date">
+                    <strong>05</strong>
+                    <small>SEP</small>
+                </div>
+
+            </div>
+
+
+            <div class="event-body">
+
+                <div class="event-category">
+                    <i class="fa-solid fa-star"></i>
+                    CELEBRATION
+                </div>
+
+                <h3>
+                    Teachers' Day Celebration
+                </h3>
+
+                <p>
+                    Enjoy cultural performances, games, appreciation
+                    activities and special programs organized by students.
+                </p>
+
+                <div class="event-details">
+
+                    <span>
+                        <i class="fa-solid fa-calendar"></i>
+                        05 September 2026
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        09:30 AM
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        College Auditorium
+                    </span>
+
+                </div>
+
+                <a href="contact.html" class="event-button">
+                    Join Event
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- 4 -->
+
+        <article class="event-card">
+
+            <div class="event-photo">
+
+                <img
+                    src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=85"
+                    alt="Coding Hackathon">
+
+                <div class="event-date">
+                    <strong>15</strong>
+                    <small>SEP</small>
+                </div>
+
+            </div>
+
+
+            <div class="event-body">
+
+                <div class="event-category">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    HACKATHON
+                </div>
+
+                <h3>
+                    24-Hour Coding Hackathon
+                </h3>
+
+                <p>
+                    Build innovative software projects, solve real-world
+                    problems and compete with other student teams.
+                </p>
+
+                <div class="event-details">
+
+                    <span>
+                        <i class="fa-solid fa-calendar"></i>
+                        15 September 2026
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        09:00 AM
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Innovation Lab
+                    </span>
+
+                </div>
+
+                <a href="contact.html" class="event-button">
+                    Participate
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- 5 -->
+
+        <article class="event-card">
+
+            <div class="event-photo">
+
+                <img
+                    src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=900&q=85"
+                    alt="Artificial Intelligence Seminar">
+
+                <div class="event-date">
+                    <strong>25</strong>
+                    <small>SEP</small>
+                </div>
+
+            </div>
+
+
+            <div class="event-body">
+
+                <div class="event-category">
+                    <i class="fa-solid fa-brain"></i>
+                    SEMINAR
+                </div>
+
+                <h3>
+                    Artificial Intelligence Seminar
+                </h3>
+
+                <p>
+                    Discover Artificial Intelligence, Machine Learning,
+                    Cyber Security and future technologies.
+                </p>
+
+                <div class="event-details">
+
+                    <span>
+                        <i class="fa-solid fa-calendar"></i>
+                        25 September 2026
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        10:30 AM
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Conference Hall
+                    </span>
+
+                </div>
+
+                <a href="contact.html" class="event-button">
+                    Reserve Seat
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- 6 -->
+
+        <article class="event-card">
+
+            <div class="event-photo">
+
+                <img
+                    src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=85"
+                    alt="IT Project Expo">
+
+                <div class="event-date">
+                    <strong>02</strong>
+                    <small>OCT</small>
+                </div>
+
+            </div>
+
+
+            <div class="event-body">
+
+                <div class="event-category">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    EXHIBITION
+                </div>
+
+                <h3>
+                    IT Project Expo 2026
+                </h3>
+
+                <p>
+                    Students showcase innovative websites, mobile apps,
+                    software projects and IoT solutions.
+                </p>
+
+                <div class="event-details">
+
+                    <span>
+                        <i class="fa-solid fa-calendar"></i>
+                        02 October 2026
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        10:00 AM
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Exhibition Hall
+                    </span>
+
+                </div>
+
+                <a href="contact.html" class="event-button">
+                    Explore Projects
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     GALLERY
+===================================================== -->
+
+<section class="event-gallery">
+
+    <div class="events-title">
+
+        <span>MEMORIES</span>
+
+        <h2>
+            Previous Event Highlights
+        </h2>
+
+        <p>
+            Memorable moments from our department activities.
+        </p>
+
+    </div>
+
+
+    <div class="photo-grid">
+
+        <img
+            src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1000&q=85"
+            alt="College Event">
+
+        <img
+            src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1000&q=85"
+            alt="Student Event">
+
+        <img
+            src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1000&q=85"
+            alt="College Activity">
+
+        <img
+            src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1000&q=85"
+            alt="Seminar">
+
+        <img
+            src="https://images.unsplash.com/photo-1515169067868-5387ec356754?auto=format&fit=crop&w=1000&q=85"
+            alt="Workshop">
+
+        <img
+            src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1000&q=85"
+            alt="Technical Event">
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="events-footer">
+
+    <div>
+
+        <h2>ABC College</h2>
+
+        <p>
+            Department of Information Technology
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <h3>Contact</h3>
+
+        <p>
+            <i class="fa-solid fa-location-dot"></i>
+            Coimbatore, Tamil Nadu
+        </p>
+
+        <p>
+            <i class="fa-solid fa-phone"></i>
+            +91 98765 43210
+        </p>
+
+        <p>
+            <i class="fa-solid fa-envelope"></i>
+            info@abccollege.edu
+        </p>
+
+    </div>
+
+</footer>
+
+
+<div class="copyright">
+
+    © 2026 ABC College -
+    Department of Information Technology
+
+</div>
+
+
+</body>
+</html>

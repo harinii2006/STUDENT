@@ -1,0 +1,1611 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | IT Department</title>
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+
+    <style>
+
+        /* =========================================================
+           RESET
+        ========================================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f8fc;
+            color: #102a43;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+
+        /* =========================================================
+           HEADER
+        ========================================================= */
+
+        .contact-header {
+            width: 100%;
+            background: #ffffff;
+            padding: 18px 5%;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 25px;
+            flex-wrap: wrap;
+
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .contact-logo {
+            min-width: 240px;
+        }
+
+        .contact-logo h2 {
+            color: #102a43;
+            font-size: 25px;
+            margin-bottom: 2px;
+        }
+
+        .contact-logo p {
+            color: #627d98;
+            font-size: 13px;
+        }
+
+
+        /* =========================================================
+           NAVIGATION
+        ========================================================= */
+
+        .contact-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            gap: 5px;
+            flex-wrap: wrap;
+        }
+
+        .contact-nav a {
+            color: #334e68;
+
+            padding: 9px 10px;
+
+            border-radius: 7px;
+
+            font-size: 13px;
+            font-weight: 600;
+
+            transition: all 0.3s ease;
+        }
+
+        .contact-nav a i {
+            margin-right: 5px;
+        }
+
+        .contact-nav a:hover {
+            background: #eff6ff;
+            color: #2563eb;
+        }
+
+        .contact-nav a.active {
+            background: #2563eb;
+            color: #ffffff;
+        }
+
+        .contact-nav a.active:hover {
+            background: #1d4ed8;
+            color: #ffffff;
+        }
+
+
+        /* =========================================================
+           PAGE BANNER
+        ========================================================= */
+
+        .contact-banner {
+            min-height: 330px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+
+            padding: 50px 20px;
+
+            background:
+                linear-gradient(
+                    rgba(8, 35, 70, 0.78),
+                    rgba(8, 35, 70, 0.78)
+                ),
+                url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1800&q=85")
+                center center / cover no-repeat;
+        }
+
+        .contact-banner-content {
+            color: #ffffff;
+            max-width: 850px;
+        }
+
+        .contact-banner-content span {
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 3px;
+        }
+
+        .contact-banner-content h1 {
+            font-size: 52px;
+            margin: 12px 0;
+        }
+
+        .contact-banner-content p {
+            font-size: 18px;
+            color: #e6eef7;
+        }
+
+
+        /* =========================================================
+           MAIN CONTACT SECTION
+        ========================================================= */
+
+        .contact-section {
+            max-width: 1250px;
+
+            margin: 0 auto;
+
+            padding: 80px 20px;
+        }
+
+        .contact-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .contact-title span {
+            color: #2563eb;
+
+            font-size: 14px;
+            font-weight: 800;
+
+            letter-spacing: 2px;
+        }
+
+        .contact-title h2 {
+            color: #102a43;
+
+            font-size: 38px;
+
+            margin: 10px 0 12px;
+        }
+
+        .contact-title p {
+            color: #627d98;
+
+            max-width: 800px;
+
+            margin: auto;
+
+            font-size: 16px;
+        }
+
+
+        /* =========================================================
+           CONTACT TWO COLUMNS
+        ========================================================= */
+
+        .contact-container {
+            display: grid;
+
+            grid-template-columns:
+                minmax(0, 1fr)
+                minmax(0, 1fr);
+
+            gap: 30px;
+
+            margin-bottom: 45px;
+        }
+
+
+        /* =========================================================
+           COMMON CARD
+        ========================================================= */
+
+        .contact-info,
+        .contact-form {
+            background: #ffffff;
+
+            padding: 32px;
+
+            border-radius: 18px;
+
+            box-shadow:
+                0 8px 30px rgba(16, 42, 67, 0.08);
+
+            border: 1px solid #e5edf5;
+        }
+
+        .contact-info h3,
+        .contact-form h3 {
+            color: #102a43;
+
+            font-size: 22px;
+
+            padding-bottom: 12px;
+
+            margin-bottom: 25px;
+
+            border-bottom: 2px solid #2563eb;
+        }
+
+
+        /* =========================================================
+           CONTACT INFORMATION
+        ========================================================= */
+
+        .contact-item {
+            margin-bottom: 23px;
+        }
+
+        .contact-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .contact-item h4 {
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            color: #2563eb;
+
+            font-size: 16px;
+
+            margin-bottom: 5px;
+        }
+
+        .contact-item h4 i {
+            width: 22px;
+        }
+
+        .contact-item p {
+            color: #486581;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+
+            margin-left: 32px;
+        }
+
+
+        /* =========================================================
+           SOCIAL LINKS
+        ========================================================= */
+
+        .social-links {
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            margin-top: 15px;
+
+            margin-left: 32px;
+
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            width: 42px;
+            height: 42px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 50%;
+
+            background: #eff6ff;
+
+            color: #2563eb;
+
+            font-size: 16px;
+
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: #2563eb;
+
+            color: #ffffff;
+
+            transform: translateY(-4px);
+        }
+
+
+        /* =========================================================
+           FORM
+        ========================================================= */
+
+        .contact-form form {
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 8px;
+        }
+
+        .contact-form label {
+            color: #334e68;
+
+            font-size: 14px;
+
+            font-weight: 700;
+
+            margin-top: 7px;
+        }
+
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+
+            width: 100%;
+
+            padding: 13px 14px;
+
+            border: 1px solid #bcccdc;
+
+            border-radius: 8px;
+
+            background: #ffffff;
+
+            color: #243b53;
+
+            font-family: inherit;
+
+            font-size: 14px;
+
+            outline: none;
+
+            transition:
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .contact-form input:focus,
+        .contact-form select:focus,
+        .contact-form textarea:focus {
+
+            border-color: #2563eb;
+
+            box-shadow:
+                0 0 0 3px rgba(37, 99, 235, 0.10);
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+
+            min-height: 120px;
+        }
+
+        .contact-form button {
+
+            margin-top: 12px;
+
+            width: 100%;
+
+            padding: 14px 20px;
+
+            border: none;
+
+            border-radius: 9px;
+
+            background: #2563eb;
+
+            color: #ffffff;
+
+            font-size: 15px;
+
+            font-weight: 700;
+
+            cursor: pointer;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            gap: 9px;
+
+            transition: all 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background: #1d4ed8;
+
+            transform: translateY(-2px);
+
+            box-shadow:
+                0 8px 20px rgba(37, 99, 235, 0.25);
+        }
+
+
+        /* =========================================================
+           SUCCESS MESSAGE
+        ========================================================= */
+
+        .success-message {
+
+            display: none;
+
+            margin-top: 15px;
+
+            padding: 13px 15px;
+
+            border-radius: 8px;
+
+            background: #ecfdf5;
+
+            color: #047857;
+
+            border: 1px solid #a7f3d0;
+
+            font-size: 14px;
+
+            font-weight: 600;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+
+        /* =========================================================
+           MAP
+        ========================================================= */
+
+        .map-section {
+
+            background: #ffffff;
+
+            padding: 25px;
+
+            border-radius: 18px;
+
+            box-shadow:
+                0 8px 30px rgba(16, 42, 67, 0.08);
+
+            border: 1px solid #e5edf5;
+
+            margin-bottom: 45px;
+        }
+
+        .map-section h3 {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            color: #102a43;
+
+            font-size: 21px;
+
+            margin-bottom: 18px;
+        }
+
+        .map-section h3 i {
+            color: #2563eb;
+        }
+
+        .map-container {
+
+            width: 100%;
+
+            height: 370px;
+
+            border-radius: 12px;
+
+            overflow: hidden;
+
+            background: #e8eef5;
+        }
+
+        .map-container iframe {
+
+            width: 100%;
+
+            height: 100%;
+
+            border: 0;
+        }
+
+
+        /* =========================================================
+           FAQ
+        ========================================================= */
+
+        .faq-section {
+            margin-top: 20px;
+        }
+
+        .faq-section > h2 {
+
+            text-align: center;
+
+            color: #102a43;
+
+            font-size: 32px;
+
+            margin-bottom: 30px;
+        }
+
+        .faq-item {
+
+            background: #ffffff;
+
+            border-radius: 12px;
+
+            padding: 20px 23px;
+
+            margin-bottom: 13px;
+
+            border: 1px solid #e5edf5;
+
+            box-shadow:
+                0 4px 15px rgba(16, 42, 67, 0.05);
+        }
+
+        .faq-item h4 {
+
+            display: flex;
+
+            align-items: flex-start;
+
+            gap: 10px;
+
+            color: #102a43;
+
+            font-size: 15px;
+
+            margin-bottom: 8px;
+        }
+
+        .faq-item h4 i {
+            color: #2563eb;
+
+            margin-top: 3px;
+        }
+
+        .faq-item p {
+
+            color: #627d98;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+
+            padding-left: 27px;
+        }
+
+
+        /* =========================================================
+           FOOTER
+        ========================================================= */
+
+        .contact-footer {
+
+            background: #102a43;
+
+            color: #ffffff;
+
+            padding: 55px 7% 0;
+        }
+
+        .footer-content {
+
+            max-width: 1250px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                1.5fr
+                1fr
+                1fr;
+
+            gap: 45px;
+
+            padding-bottom: 40px;
+        }
+
+        .footer-about h2,
+        .footer-links h3,
+        .footer-contact h3 {
+
+            margin-bottom: 15px;
+
+            color: #ffffff;
+        }
+
+        .footer-about p,
+        .footer-contact p {
+
+            color: #cbd8e5;
+
+            font-size: 14px;
+
+            line-height: 1.8;
+
+            margin-bottom: 5px;
+        }
+
+        .footer-links {
+
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: flex-start;
+        }
+
+        .footer-links a {
+
+            color: #cbd8e5;
+
+            font-size: 14px;
+
+            margin-bottom: 7px;
+
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+
+            color: #60a5fa;
+
+            transform: translateX(4px);
+        }
+
+        .footer-contact i {
+            width: 20px;
+            color: #60a5fa;
+        }
+
+
+        /* =========================================================
+           FOOTER BOTTOM
+        ========================================================= */
+
+        .footer-bottom {
+
+            border-top: 1px solid rgba(255,255,255,0.12);
+
+            padding: 18px 0;
+
+            text-align: center;
+
+            color: #b8c7d6;
+
+            font-size: 13px;
+        }
+
+        .footer-bottom p {
+            margin: 3px 0;
+        }
+
+
+        /* =========================================================
+           TABLET
+        ========================================================= */
+
+        @media (max-width: 1050px) {
+
+            .contact-header {
+                flex-direction: column;
+            }
+
+            .contact-logo {
+                text-align: center;
+            }
+
+            .contact-nav {
+                width: 100%;
+            }
+
+            .footer-content {
+                grid-template-columns:
+                    1fr 1fr;
+            }
+
+            .footer-about {
+                grid-column: 1 / -1;
+            }
+        }
+
+
+        /* =========================================================
+           MOBILE
+        ========================================================= */
+
+        @media (max-width: 768px) {
+
+            .contact-header {
+                position: relative;
+
+                padding: 18px 15px;
+            }
+
+            .contact-logo {
+                width: 100%;
+            }
+
+            .contact-nav {
+                width: 100%;
+
+                gap: 4px;
+            }
+
+            .contact-nav a {
+                padding: 8px;
+
+                font-size: 12px;
+            }
+
+            .contact-banner {
+                min-height: 270px;
+            }
+
+            .contact-banner-content h1 {
+                font-size: 38px;
+            }
+
+            .contact-banner-content p {
+                font-size: 15px;
+            }
+
+            .contact-section {
+                padding: 60px 15px;
+            }
+
+            .contact-title h2 {
+                font-size: 30px;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+
+                gap: 25px;
+            }
+
+            .contact-info,
+            .contact-form {
+                padding: 25px 20px;
+            }
+
+            .map-container {
+                height: 300px;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+
+                gap: 30px;
+            }
+
+            .footer-about {
+                grid-column: auto;
+            }
+        }
+
+
+        /* =========================================================
+           SMALL MOBILE
+        ========================================================= */
+
+        @media (max-width: 480px) {
+
+            .contact-logo h2 {
+                font-size: 22px;
+            }
+
+            .contact-nav a {
+                font-size: 11px;
+
+                padding: 7px 6px;
+            }
+
+            .contact-nav a i {
+                margin-right: 2px;
+            }
+
+            .contact-banner-content h1 {
+                font-size: 31px;
+            }
+
+            .contact-banner-content p {
+                font-size: 14px;
+            }
+
+            .contact-title h2 {
+                font-size: 27px;
+            }
+
+            .map-section {
+                padding: 18px;
+            }
+
+            .map-container {
+                height: 260px;
+            }
+
+            .faq-section > h2 {
+                font-size: 26px;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header class="contact-header">
+
+    <div class="contact-logo">
+
+        <h2>ABC College</h2>
+
+        <p>
+            Department of Information Technology
+        </p>
+
+    </div>
+
+
+    <nav class="contact-nav" aria-label="Main Navigation">
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            Home
+        </a>
+
+        <a href="about.html">
+            <i class="fa-solid fa-circle-info"></i>
+            About
+        </a>
+
+        <a href="faculty.html">
+            <i class="fa-solid fa-user-tie"></i>
+            Faculty
+        </a>
+
+        <a href="students.html">
+            <i class="fa-solid fa-user-graduate"></i>
+            Students
+        </a>
+
+        <a href="course.html">
+            <i class="fa-solid fa-book-open"></i>
+            Courses
+        </a>
+
+        <a href="events.html">
+            <i class="fa-solid fa-calendar-days"></i>
+            Events
+        </a>
+
+        <a href="announcement.html">
+            <i class="fa-solid fa-bullhorn"></i>
+            Announcements
+        </a>
+
+        <a href="gallery.html">
+            <i class="fa-solid fa-images"></i>
+            Gallery
+        </a>
+
+        <a href="timetable.html">
+            <i class="fa-solid fa-clock"></i>
+            Timetable
+        </a>
+
+        <a href="contact.html" class="active">
+            <i class="fa-solid fa-envelope"></i>
+            Contact
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================================================
+     PAGE BANNER
+========================================================= -->
+
+<section class="contact-banner">
+
+    <div class="contact-banner-content">
+
+        <span>ABC COLLEGE</span>
+
+        <h1>Contact Us</h1>
+
+        <p>
+            Get in touch with the Department of Information Technology.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CONTACT MAIN
+========================================================= -->
+
+<section class="contact-section">
+
+
+    <!-- TITLE -->
+
+    <div class="contact-title">
+
+        <span>GET IN TOUCH</span>
+
+        <h2>We Are Here To Help</h2>
+
+        <p>
+            We are happy to assist students, parents and visitors.
+            Contact the department for any academic or general enquiries.
+        </p>
+
+    </div>
+
+
+    <!-- =====================================================
+         CONTACT INFORMATION + FORM
+    ====================================================== -->
+
+    <div class="contact-container">
+
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="contact-info">
+
+            <h3>
+                Department Information
+            </h3>
+
+
+            <!-- ADDRESS -->
+
+            <div class="contact-item">
+
+                <h4>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Address
+                </h4>
+
+                <p>
+                    ABC College,<br>
+                    Department of Information Technology,<br>
+                    Coimbatore, Tamil Nadu.
+                </p>
+
+            </div>
+
+
+            <!-- PHONE -->
+
+            <div class="contact-item">
+
+                <h4>
+                    <i class="fa-solid fa-phone"></i>
+                    Phone
+                </h4>
+
+                <p>
+                    +91 98765 43210
+                </p>
+
+            </div>
+
+
+            <!-- EMAIL -->
+
+            <div class="contact-item">
+
+                <h4>
+                    <i class="fa-solid fa-envelope"></i>
+                    Email
+                </h4>
+
+                <p>
+                    itdepartment@abccollege.edu
+                </p>
+
+            </div>
+
+
+            <!-- OFFICE HOURS -->
+
+            <div class="contact-item">
+
+                <h4>
+                    <i class="fa-solid fa-clock"></i>
+                    Office Hours
+                </h4>
+
+                <p>
+                    Monday - Friday<br>
+                    9:00 AM - 4:30 PM
+                </p>
+
+            </div>
+
+
+            <!-- SOCIAL MEDIA -->
+
+            <div class="contact-item">
+
+                <h4>
+                    <i class="fa-solid fa-share-nodes"></i>
+                    Connect With Us
+                </h4>
+
+                <div class="social-links">
+
+                    <a
+                        href="#"
+                        aria-label="LinkedIn"
+                        title="LinkedIn"
+                    >
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="X"
+                        title="X"
+                    >
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="Facebook"
+                        title="Facebook"
+                    >
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="Instagram"
+                        title="Instagram"
+                    >
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="YouTube"
+                        title="YouTube"
+                    >
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             CONTACT FORM
+        ================================================== -->
+
+        <div class="contact-form">
+
+            <h3>
+                Send Us a Message
+            </h3>
+
+
+            <form id="contactForm">
+
+
+                <!-- NAME -->
+
+                <label for="name">
+                    Full Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+
+                <!-- EMAIL -->
+
+                <label for="email">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+
+                <!-- INQUIRY -->
+
+                <label for="category">
+                    Inquiry Type
+                </label>
+
+                <select
+                    id="category"
+                    name="category"
+                    required
+                >
+
+                    <option
+                        value=""
+                        disabled
+                        selected
+                    >
+                        Select an inquiry type
+                    </option>
+
+                    <option value="admissions">
+                        Admissions & Eligibility
+                    </option>
+
+                    <option value="academics">
+                        Academic Curriculum
+                    </option>
+
+                    <option value="placements">
+                        Placements & Internships
+                    </option>
+
+                    <option value="general">
+                        General Enquiry
+                    </option>
+
+                </select>
+
+
+                <!-- SUBJECT -->
+
+                <label for="subject">
+                    Subject
+                </label>
+
+                <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="Enter subject"
+                    required
+                >
+
+
+                <!-- MESSAGE -->
+
+                <label for="message">
+                    Message
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Enter your message"
+                    required
+                ></textarea>
+
+
+                <!-- BUTTON -->
+
+                <button type="submit">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Send Message
+
+                </button>
+
+
+                <!-- SUCCESS -->
+
+                <div
+                    class="success-message"
+                    id="successMessage"
+                >
+                    <i class="fa-solid fa-circle-check"></i>
+                    Your message has been submitted successfully!
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         GOOGLE MAP
+    ====================================================== -->
+
+    <div class="map-section">
+
+        <h3>
+
+            <i class="fa-solid fa-map-location-dot"></i>
+
+            Find Us on Google Maps
+
+        </h3>
+
+
+        <div class="map-container">
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125322.51146200271!2d76.88483286392095!3d11.011701540722353!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba859af2f971cb5%3A0x2fc1c81e183ed282!2sCoimbatore%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="ABC College Location"
+            ></iframe>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         FAQ
+    ====================================================== -->
+
+    <div class="faq-section">
+
+        <h2>
+            Frequently Asked Questions
+        </h2>
+
+
+        <!-- FAQ 1 -->
+
+        <div class="faq-item">
+
+            <h4>
+
+                <i class="fa-solid fa-circle-question"></i>
+
+                What are the office timings for student queries?
+
+            </h4>
+
+            <p>
+                The department office is open for student queries
+                between 9:00 AM and 4:30 PM, Monday to Friday.
+            </p>
+
+        </div>
+
+
+        <!-- FAQ 2 -->
+
+        <div class="faq-item">
+
+            <h4>
+
+                <i class="fa-solid fa-circle-question"></i>
+
+                How can I schedule a meeting with the Head of Department?
+
+            </h4>
+
+            <p>
+                Prior appointment is required. You can send a request
+                through the contact form above by selecting
+                "General Enquiry" or contact the department directly.
+            </p>
+
+        </div>
+
+
+        <!-- FAQ 3 -->
+
+        <div class="faq-item">
+
+            <h4>
+
+                <i class="fa-solid fa-circle-question"></i>
+
+                How can I ask about admissions?
+
+            </h4>
+
+            <p>
+                Select "Admissions & Eligibility" in the inquiry type
+                and submit your question through the contact form.
+            </p>
+
+        </div>
+
+
+        <!-- FAQ 4 -->
+
+        <div class="faq-item">
+
+            <h4>
+
+                <i class="fa-solid fa-circle-question"></i>
+
+                Does the department provide internship guidance?
+
+            </h4>
+
+            <p>
+                Yes. Students can contact the department for information
+                regarding internships, training and placement activities.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer class="contact-footer">
+
+    <div class="footer-content">
+
+
+        <!-- ABOUT -->
+
+        <div class="footer-about">
+
+            <h2>
+                ABC College
+            </h2>
+
+            <p>
+                Department of Information Technology
+            </p>
+
+            <p>
+                Empowering students through education,
+                technology and innovation.
+            </p>
+
+        </div>
+
+
+        <!-- LINKS -->
+
+        <div class="footer-links">
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About</a>
+
+            <a href="faculty.html">Faculty</a>
+
+            <a href="students.html">Students</a>
+
+            <a href="course.html">Courses</a>
+
+            <a href="events.html">Events</a>
+
+            <a href="announcement.html">Announcements</a>
+
+            <a href="gallery.html">Gallery</a>
+
+            <a href="timetable.html">Timetable</a>
+
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+
+        <!-- CONTACT -->
+
+        <div class="footer-contact">
+
+            <h3>
+                Contact Information
+            </h3>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                Coimbatore, Tamil Nadu
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                +91 98765 43210
+            </p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                info@abccollege.edu
+            </p>
+
+            <p>
+                <i class="fa-solid fa-clock"></i>
+                Mon - Fri: 9:00 AM - 4:30 PM
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p>
+            &copy; 2026 ABC College -
+            Department of Information Technology
+        </p>
+
+        <p>
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script>
+
+    /* =====================================================
+       CONTACT FORM
+    ===================================================== */
+
+    const contactForm =
+        document.getElementById("contactForm");
+
+    const successMessage =
+        document.getElementById("successMessage");
+
+
+    contactForm.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+
+        const name =
+            document.getElementById("name").value.trim();
+
+        const email =
+            document.getElementById("email").value.trim();
+
+        const category =
+            document.getElementById("category").value;
+
+        const subject =
+            document.getElementById("subject").value.trim();
+
+        const message =
+            document.getElementById("message").value.trim();
+
+
+        if (
+            name === "" ||
+            email === "" ||
+            category === "" ||
+            subject === "" ||
+            message === ""
+        ) {
+
+            alert("Please fill in all fields.");
+
+            return;
+        }
+
+
+        /* Show success */
+
+        successMessage.classList.add("show");
+
+
+        /* Clear form */
+
+        contactForm.reset();
+
+
+        /* Automatically hide success message */
+
+        setTimeout(function() {
+
+            successMessage.classList.remove("show");
+
+        }, 5000);
+
+    });
+
+
+</script>
+
+
+<!-- Your existing JavaScript -->
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>
